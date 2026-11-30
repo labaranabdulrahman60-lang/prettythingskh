@@ -114,9 +114,6 @@
           "variantName": "Vanilla cake "
         },
         {
-          "variantName": "Vanilla rhode "
-        },
-        {
           "variantName": "Peach pit "
         }
       ],
@@ -1326,7 +1323,7 @@
       "cat": "beauty",
       "id": 120,
       "minOrder": 10,
-      "wholesale": true
+      "wholesale": false
     },
     {
       "variations": [
@@ -1599,9 +1596,6 @@
         },
         {
           "variantName": "Brown sugar "
-        },
-        {
-          "variantName": "Poppy "
         }
       ],
       "img": "/images/products/img_9075.jpeg",
@@ -1714,7 +1708,7 @@
       "price": 1500,
       "wholesalePrice": 850,
       "name": "Phone sticker ",
-      "stock": true,
+      "stock": false,
       "cat": "accessories",
       "id": 210,
       "minOrder": 5,
@@ -2041,7 +2035,7 @@
       "price": 350,
       "wholesalePrice": 166,
       "name": "Face mask ",
-      "stock": true,
+      "stock": false,
       "cat": "beauty",
       "id": 501,
       "minOrder": 12,
@@ -2052,7 +2046,7 @@
       "price": 350,
       "wholesalePrice": 150,
       "name": "Lip mask ",
-      "stock": true,
+      "stock": false,
       "cat": "beauty",
       "id": 502,
       "minOrder": 12,
@@ -2063,7 +2057,7 @@
       "price": 350,
       "wholesalePrice": 150,
       "name": "Eye mask ",
-      "stock": true,
+      "stock": false,
       "cat": "beauty",
       "id": 503,
       "minOrder": 12,
@@ -2107,7 +2101,7 @@
       "price": 850,
       "wholesalePrice": 500,
       "name": "Handsleeve ",
-      "stock": true,
+      "stock": false,
       "cat": "beauty",
       "id": 507,
       "minOrder": 10,
@@ -2287,7 +2281,7 @@
     {
       "wholesale": false,
       "minOrder": 10,
-      "stock": true,
+      "stock": false,
       "id": 544,
       "name": "Thank you card 50pcs ",
       "price": 1500,
