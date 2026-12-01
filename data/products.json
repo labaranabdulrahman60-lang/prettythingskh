@@ -1905,7 +1905,7 @@
       "price": 1500,
       "wholesalePrice": 1000,
       "name": "Lip linear ",
-      "stock": true,
+      "stock": false,
       "cat": "beauty",
       "id": 408,
       "minOrder": 5,
@@ -2271,7 +2271,7 @@
     {
       "wholesale": false,
       "minOrder": 10,
-      "stock": true,
+      "stock": false,
       "id": 543,
       "name": "Gift box 15cm ",
       "price": 450,
