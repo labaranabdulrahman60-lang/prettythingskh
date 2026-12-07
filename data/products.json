@@ -2289,7 +2289,7 @@
       "cat": "bundles"
     },
     {
-      "img": "/images/products/img_4066.png",
+      "img": "/images/products/img_4067.jpeg",
       "price": 1000,
       "wholesalePrice": 500,
       "name": "Manicure set ",
@@ -2300,18 +2300,25 @@
       "wholesale": true
     },
     {
-      "variations": [
-        {
-          "variantColors": [
-            "Pink ",
-            "Red "
-          ]
-        }
-      ],
-      "img": "/images/products/img_4068.png",
+      "variations": [],
+      "img": "/images/products/img_4068.jpeg",
       "price": 1000,
       "wholesalePrice": 650,
       "name": "Moisturizing lip balm",
+      "colors": [
+        {
+          "name": "Pink",
+          "available": true
+        },
+        {
+          "name": "Red",
+          "available": true
+        },
+        {
+          "name": "Strawberry",
+          "available": true
+        }
+      ],
       "stock": true,
       "cat": "beauty",
       "id": 801,
@@ -2319,7 +2326,7 @@
       "wholesale": true
     },
     {
-      "img": "/images/products/img_4069.png",
+      "img": "/images/products/img_4069.jpeg",
       "price": 4500,
       "name": "Selfie stick ",
       "colors": [
@@ -2339,7 +2346,7 @@
       "wholesale": false
     },
     {
-      "img": "/images/products/img_4071.png",
+      "img": "/images/products/7f6623b6-bf75-40e2-943b-c4337cfc66d7.jpeg",
       "price": 1000,
       "wholesalePrice": 850,
       "name": "Lip gloss (oil)",
@@ -2357,6 +2364,29 @@
       "cat": "beauty",
       "id": 805,
       "minOrder": 12,
+      "wholesale": true
+    },
+    {
+      "img": "/images/products/img_4072.jpeg",
+      "price": 1500,
+      "wholesalePrice": 1000,
+      "name": "Doubled sided mirror ",
+      "stock": true,
+      "cat": "accessories",
+      "id": 806,
+      "minOrder": 5,
+      "wholesale": true
+    },
+    {
+      "oldPrice": "",
+      "img": "/images/products/img_4073.jpeg",
+      "price": 150,
+      "wholesalePrice": 150,
+      "name": "Mud mask wholesale",
+      "stock": true,
+      "cat": "beauty",
+      "id": 808,
+      "minOrder": 10,
       "wholesale": true
     }
   ]
