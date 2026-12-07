@@ -2287,6 +2287,17 @@
       "price": 1500,
       "img": "/images/products/img_0055.jpeg",
       "cat": "bundles"
+    },
+    {
+      "img": "/images/products/img_4066.png",
+      "price": 1000,
+      "wholesalePrice": 500,
+      "name": "Manicure set ",
+      "stock": true,
+      "cat": "beauty",
+      "id": 800,
+      "minOrder": 12,
+      "wholesale": true
     }
   ]
 }
