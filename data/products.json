@@ -2298,6 +2298,25 @@
       "id": 800,
       "minOrder": 12,
       "wholesale": true
+    },
+    {
+      "variations": [
+        {
+          "variantColors": [
+            "Pink ",
+            "Red "
+          ]
+        }
+      ],
+      "img": "/images/products/img_4068.png",
+      "price": 1000,
+      "wholesalePrice": 650,
+      "name": "Moisturizing lip balm",
+      "stock": true,
+      "cat": "beauty",
+      "id": 801,
+      "minOrder": 12,
+      "wholesale": true
     }
   ]
 }
