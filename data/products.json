@@ -2317,6 +2317,47 @@
       "id": 801,
       "minOrder": 12,
       "wholesale": true
+    },
+    {
+      "img": "/images/products/img_4069.png",
+      "price": 4500,
+      "name": "Selfie stick ",
+      "colors": [
+        {
+          "name": "Pink",
+          "available": true
+        },
+        {
+          "name": "Black",
+          "available": true
+        }
+      ],
+      "stock": true,
+      "cat": "accessories",
+      "id": 803,
+      "minOrder": 1,
+      "wholesale": false
+    },
+    {
+      "img": "/images/products/img_4071.png",
+      "price": 1000,
+      "wholesalePrice": 850,
+      "name": "Lip gloss (oil)",
+      "colors": [
+        {
+          "name": "Pink",
+          "available": true
+        },
+        {
+          "name": "Light Pink",
+          "available": true
+        }
+      ],
+      "stock": true,
+      "cat": "beauty",
+      "id": 805,
+      "minOrder": 12,
+      "wholesale": true
     }
   ]
 }
