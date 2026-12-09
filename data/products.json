@@ -2380,13 +2380,13 @@
     {
       "oldPrice": "",
       "img": "/images/products/img_4073.jpeg",
-      "price": 150,
+      "price": 250,
       "wholesalePrice": 150,
       "name": "Mud mask wholesale",
       "stock": true,
       "cat": "beauty",
       "id": 808,
-      "minOrder": 10,
+      "minOrder": 12,
       "wholesale": true
     }
   ]
