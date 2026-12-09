@@ -2388,6 +2388,70 @@
       "id": 808,
       "minOrder": 12,
       "wholesale": true
+    },
+    {
+      "img": "/images/products/img_4096.jpeg",
+      "price": 1000,
+      "wholesalePrice": 500,
+      "name": "Perfume atomisers ",
+      "stock": true,
+      "cat": "beauty",
+      "id": 809,
+      "minOrder": 5,
+      "wholesale": true
+    },
+    {
+      "img": "/images/products/img_4097.jpeg",
+      "price": 1000,
+      "wholesalePrice": 650,
+      "name": "Mouthwash ",
+      "stock": true,
+      "cat": "beauty",
+      "id": 810,
+      "minOrder": 5,
+      "wholesale": true
+    },
+    {
+      "variations": [
+        {
+          "variantName": "Pack "
+        }
+      ],
+      "img": "/images/products/img_4099.jpeg",
+      "price": 10000,
+      "name": "Menstrual ",
+      "stock": true,
+      "stock_levels": [
+        {
+          "variation_qty": 1,
+          "variation_name": "Pack "
+        }
+      ],
+      "id": 811,
+      "minOrder": 10,
+      "wholesale": false
+    },
+    {
+      "img": "/images/products/img_4103.jpeg",
+      "price": 2000,
+      "wholesalePrice": 1800,
+      "name": "Mini size flower",
+      "stock": true,
+      "cat": "bundles",
+      "id": 812,
+      "minOrder": 10,
+      "wholesale": true
+    },
+    {
+      "img": "/images/products/img_4104.jpeg",
+      "price": 650,
+      "wholesalePrice": 400,
+      "name": "Tongue scraper",
+      "stock": true,
+      "cat": "accessories",
+      "id": 813,
+      "minOrder": 10,
+      "wholesale": true
     }
   ]
 }
