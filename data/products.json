@@ -2404,7 +2404,7 @@
       "img": "/images/products/img_4097.jpeg",
       "price": 1000,
       "wholesalePrice": 650,
-      "name": "Mouthwash ",
+      "name": "Mouth spray ",
       "stock": true,
       "cat": "beauty",
       "id": 810,
@@ -2419,8 +2419,9 @@
       ],
       "img": "/images/products/img_4099.jpeg",
       "price": 10000,
-      "name": "Menstrual ",
+      "name": " Menstrual belt ",
       "stock": true,
+      "cat": "accessories",
       "stock_levels": [
         {
           "variation_qty": 1,
@@ -2435,9 +2436,9 @@
       "img": "/images/products/img_4103.jpeg",
       "price": 2000,
       "wholesalePrice": 1800,
-      "name": "Mini size flower",
+      "name": "Mirror  stand ",
       "stock": true,
-      "cat": "bundles",
+      "cat": "accessories",
       "id": 812,
       "minOrder": 10,
       "wholesale": true
