@@ -237,22 +237,10 @@
     {
       "variations": [
         {
-          "variantName": "16pro "
-        },
-        {
-          "variantName": "13pro "
-        },
-        {
           "variantName": "15pro "
         },
         {
-          "variantName": "14pro "
-        },
-        {
           "variantName": "15pro max "
-        },
-        {
-          "variantName": "Xs max "
         },
         {
           "variantName": "7plus "
@@ -283,12 +271,6 @@
         },
         {
           "variantName": "15plus"
-        },
-        {
-          "variantName": "16"
-        },
-        {
-          "variantName": "11pro max "
         }
       ],
       "oldPrice": "",
@@ -305,21 +287,6 @@
     },
     {
       "variations": [
-        {
-          "variantName": "16"
-        },
-        {
-          "variantName": "16pro"
-        },
-        {
-          "variantName": "13pro "
-        },
-        {
-          "variantName": "11pro "
-        },
-        {
-          "variantName": "11pro max "
-        },
         {
           "variantName": "Xr "
         },
@@ -358,6 +325,9 @@
         },
         {
           "variantName": "15pro"
+        },
+        {
+          "variantName": "15proMax "
         }
       ],
       "oldPrice": 2000,
@@ -537,12 +507,6 @@
     {
       "variations": [
         {
-          "variantName": "16pm "
-        },
-        {
-          "variantName": "16pro "
-        },
-        {
           "variantName": "15plus "
         },
         {
@@ -553,18 +517,6 @@
         },
         {
           "variantName": "12mini "
-        },
-        {
-          "variantName": "11pro max "
-        },
-        {
-          "variantName": "11pro"
-        },
-        {
-          "variantName": "13pro "
-        },
-        {
-          "variantName": "14pro "
         },
         {
           "variantName": "15pro "
@@ -601,7 +553,7 @@
       "wholesalePrice": 300,
       "name": "Phone Suctions",
       "colors": [],
-      "stock": true,
+      "stock": false,
       "cat": "cases",
       "id": 36,
       "minOrder": 12,
@@ -1080,7 +1032,7 @@
       "wholesalePrice": 650,
       "name": "Rhode Sticker",
       "colors": [],
-      "stock": true,
+      "stock": false,
       "cat": "accessories",
       "id": 80,
       "minOrder": 10,
@@ -1137,19 +1089,6 @@
       "id": 82,
       "minOrder": 10,
       "wholesale": false
-    },
-    {
-      "oldPrice": 7500,
-      "img": "/images/products/img_8984.png",
-      "price": 4500,
-      "wholesalePrice": 4000,
-      "name": "LED Light",
-      "colors": [],
-      "stock": true,
-      "cat": "accessories",
-      "id": 84,
-      "minOrder": 5,
-      "wholesale": true
     },
     {
       "variations": [
@@ -1477,12 +1416,6 @@
     },
     {
       "variations": [
-        {
-          "variantName": "18pro "
-        },
-        {
-          "variantName": "17pro "
-        },
         {
           "variantName": "16pro max "
         },
@@ -1868,7 +1801,7 @@
       "price": 1500,
       "wholesalePrice": 1000,
       "name": "Lip tint tear ",
-      "stock": true,
+      "stock": false,
       "cat": "beauty",
       "id": 330,
       "minOrder": 5,
@@ -2046,7 +1979,7 @@
       "price": 350,
       "wholesalePrice": 150,
       "name": "Lip mask ",
-      "stock": true,
+      "stock": false,
       "cat": "beauty",
       "id": 502,
       "minOrder": 12,
@@ -2057,7 +1990,7 @@
       "price": 350,
       "wholesalePrice": 150,
       "name": "Eye mask ",
-      "stock": true,
+      "stock": false,
       "cat": "beauty",
       "id": 503,
       "minOrder": 12,
@@ -2293,7 +2226,7 @@
       "price": 1000,
       "wholesalePrice": 500,
       "name": "Manicure set ",
-      "stock": true,
+      "stock": false,
       "cat": "beauty",
       "id": 800,
       "minOrder": 12,
@@ -2360,7 +2293,7 @@
           "available": true
         }
       ],
-      "stock": true,
+      "stock": false,
       "cat": "beauty",
       "id": 805,
       "minOrder": 12,
@@ -2371,7 +2304,7 @@
       "price": 1500,
       "wholesalePrice": 1000,
       "name": "Doubled sided mirror ",
-      "stock": true,
+      "stock": false,
       "cat": "accessories",
       "id": 806,
       "minOrder": 5,
@@ -2405,7 +2338,7 @@
       "price": 1000,
       "wholesalePrice": 650,
       "name": "Mouth spray ",
-      "stock": true,
+      "stock": false,
       "cat": "beauty",
       "id": 810,
       "minOrder": 5,
@@ -2440,7 +2373,7 @@
       "stock": true,
       "cat": "accessories",
       "id": 812,
-      "minOrder": 10,
+      "minOrder": 5,
       "wholesale": true
     },
     {
