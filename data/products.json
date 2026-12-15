@@ -2056,7 +2056,7 @@
       "price": 5000,
       "wholesalePrice": 3500,
       "name": "Ribbon bag ",
-      "stock": true,
+      "stock": false,
       "cat": "beauty",
       "id": 509,
       "minOrder": 5,
