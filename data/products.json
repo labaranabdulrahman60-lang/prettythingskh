@@ -942,24 +942,6 @@
     {
       "variations": [
         {
-          "variantName": "White "
-        }
-      ],
-      "oldPrice": 3500,
-      "img": "/images/products/img_9001.jpeg",
-      "price": 3000,
-      "wholesalePrice": 2000,
-      "name": "Van Cleef Bracelet ",
-      "colors": [],
-      "stock": true,
-      "cat": "accessories",
-      "id": 75,
-      "minOrder": 5,
-      "wholesale": true
-    },
-    {
-      "variations": [
-        {
           "variantName": "Power chain with rubber "
         },
         {
@@ -1109,7 +1091,7 @@
       "wholesalePrice": 5000,
       "name": "Tattoo Stickers Wholesale (30pc)",
       "colors": [],
-      "stock": false,
+      "stock": true,
       "cat": "bundles",
       "id": 91,
       "minOrder": 30,
@@ -1398,21 +1380,11 @@
       "price": 500,
       "wholesalePrice": 300,
       "name": "Pimples patches ",
-      "stock": true,
+      "stock": false,
       "cat": "accessories",
       "id": 131,
       "minOrder": 12,
       "wholesale": true
-    },
-    {
-      "wholesale": false,
-      "minOrder": 10,
-      "stock": true,
-      "id": 150,
-      "name": "Stanley cup ",
-      "price": 12000,
-      "img": "/images/products/img_9067.jpeg",
-      "cat": "accessories"
     },
     {
       "variations": [
@@ -1723,7 +1695,7 @@
       "price": 500,
       "wholesalePrice": 350,
       "name": "Flower clip ",
-      "stock": false,
+      "stock": true,
       "cat": "accessories",
       "id": 240,
       "minOrder": 5,
@@ -1749,25 +1721,6 @@
       "stock": true,
       "cat": "bundles",
       "id": 300,
-      "minOrder": 5,
-      "wholesale": true
-    },
-    {
-      "variations": [
-        {
-          "variantName": "17pro max "
-        },
-        {
-          "variantName": "18pro max "
-        }
-      ],
-      "img": "/images/products/img_9253.jpeg",
-      "price": 4500,
-      "wholesalePrice": 2500,
-      "name": "Jelly case 2in1 case ",
-      "stock": false,
-      "cat": "cases",
-      "id": 302,
       "minOrder": 5,
       "wholesale": true
     },
@@ -1968,7 +1921,7 @@
       "price": 350,
       "wholesalePrice": 166,
       "name": "Face mask ",
-      "stock": true,
+      "stock": false,
       "cat": "beauty",
       "id": 501,
       "minOrder": 12,
@@ -2149,7 +2102,7 @@
       "price": 2000,
       "wholesalePrice": 1500,
       "name": "Phone stand ",
-      "stock": true,
+      "stock": false,
       "cat": "beauty",
       "id": 523,
       "minOrder": 5,
@@ -2199,26 +2152,6 @@
       "name": "Giftbox 13cm ",
       "price": 350,
       "img": "/images/products/img_1485.jpeg",
-      "cat": "bundles"
-    },
-    {
-      "wholesale": false,
-      "minOrder": 10,
-      "stock": false,
-      "id": 543,
-      "name": "Gift box 15cm ",
-      "price": 450,
-      "img": "/images/products/img_1487.jpeg",
-      "cat": "bundles"
-    },
-    {
-      "wholesale": false,
-      "minOrder": 10,
-      "stock": false,
-      "id": 544,
-      "name": "Thank you card 50pcs ",
-      "price": 1500,
-      "img": "/images/products/img_0055.jpeg",
       "cat": "bundles"
     },
     {
@@ -2316,7 +2249,7 @@
       "price": 250,
       "wholesalePrice": 150,
       "name": "Mud mask wholesale",
-      "stock": true,
+      "stock": false,
       "cat": "beauty",
       "id": 808,
       "minOrder": 12,
