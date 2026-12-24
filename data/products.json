@@ -2185,7 +2185,7 @@
           "available": true
         }
       ],
-      "stock": true,
+      "stock": false,
       "cat": "beauty",
       "id": 801,
       "minOrder": 12,
